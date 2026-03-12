@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/dnuzi/mova-npm-media/main/banner.webp"
+    alt="Header Banner"
+    width="500"
+    height="300"
+  />
+</div>
 
-<!--
-**kelumxzz/kelumxzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+<h1 align="center" id="macropower-title"> @KelumXz</h1>
+<h3 align="center" id="macropower-title">its kelum shrii viduranga (ShRii)</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dnuzi&theme=github-compact&custom_title=@KelumXz%20Activity%20Graph&hide_border=true)
